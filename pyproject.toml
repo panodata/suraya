@@ -70,7 +70,7 @@ dependencies = [
   "attrs",
   "click",
   "hishel<0.2",
-  "httpx<0.29",
+  "httpx<0.30",
   "munch",
   "pueblo",
   "pypdl",
